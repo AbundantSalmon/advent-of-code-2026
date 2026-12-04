@@ -165,7 +165,7 @@
     <configuration>
             <installHooks>
           <!-- The location of a git hook to install into the default hooks directory. -->
-          <pre-commit>precommit/hook.sh</pre-commit>
+          <pre-commit>precommit/pre-commit</pre-commit>
         </installHooks>
     </configuration>
       <executions>
@@ -173,7 +173,6 @@
             <goals>
                   <goal>install</goal>
             </goals>
-            <phase>initialize</phase>
         </execution>
     </executions>
 </plugin>
