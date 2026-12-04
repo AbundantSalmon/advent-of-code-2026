@@ -14,7 +14,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
     <spotless.version>3.12.0</spotless.version>
-    <git-build-hook-maven-plugin.version>3.12.0</git-build-hook-maven-plugin.version>
+    <git-build-hook-maven-plugin.version>3.6.0</git-build-hook-maven-plugin.version>
   </properties>
 
   <dependencyManagement>
