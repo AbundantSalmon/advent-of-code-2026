@@ -14,6 +14,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
     <spotless.version>3.12.0</spotless.version>
+    <git-build-hook-maven-plugin.version>3.12.0</git-build-hook-maven-plugin.version>
   </properties>
 
   <dependencyManagement>
@@ -45,6 +46,11 @@
       <artifactId>spotless-maven-plugin</artifactId>
       <version>${spotless.version}</version>
     </dependency>
+      <dependency>
+    <groupId>com.rudikershaw.gitbuildhook</groupId>
+    <artifactId>git-build-hook-maven-plugin</artifactId>
+      <version>${git-build-hook-maven-plugin.version}</version>
+</dependency>
   </dependencies>
 
   <build>
@@ -155,7 +161,7 @@
           <plugin>
     <groupId>com.rudikershaw.gitbuildhook</groupId>
     <artifactId>git-build-hook-maven-plugin</artifactId>
-    <version>3.6.0</version>
+      <version>${git-build-hook-maven-plugin.version}</version>
     <configuration>
         <preCommit>mvn spotless:apply</preCommit>
     </configuration>
