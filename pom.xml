@@ -46,11 +46,11 @@
       <artifactId>spotless-maven-plugin</artifactId>
       <version>${spotless.version}</version>
     </dependency>
-      <dependency>
-    <groupId>com.rudikershaw.gitbuildhook</groupId>
-    <artifactId>git-build-hook-maven-plugin</artifactId>
+    <dependency>
+      <groupId>com.rudikershaw.gitbuildhook</groupId>
+      <artifactId>git-build-hook-maven-plugin</artifactId>
       <version>${git-build-hook-maven-plugin.version}</version>
-</dependency>
+    </dependency>
   </dependencies>
 
   <build>
@@ -161,24 +161,24 @@
       </plugins>
     </pluginManagement>
     <plugins>
-          <plugin>
-    <groupId>com.rudikershaw.gitbuildhook</groupId>
-    <artifactId>git-build-hook-maven-plugin</artifactId>
-       <version>${git-build-hook-maven-plugin.version}</version>
-    <configuration>
-            <gitConfig>
-          <!-- The location of the directory you are using to store the Git hooks in your project. -->
-          <core.hooksPath>hooks/</core.hooksPath>
-        </gitConfig>
-    </configuration>
-      <executions>
-        <execution>
+      <plugin>
+        <groupId>com.rudikershaw.gitbuildhook</groupId>
+        <artifactId>git-build-hook-maven-plugin</artifactId>
+        <version>${git-build-hook-maven-plugin.version}</version>
+        <configuration>
+          <gitConfig>
+            <!-- The location of the directory you are using to store the Git hooks in your project. -->
+            <core.hooksPath>hooks/</core.hooksPath>
+          </gitConfig>
+        </configuration>
+        <executions>
+          <execution>
             <goals>
-                  <goal>configure</goal>
+              <goal>configure</goal>
             </goals>
-        </execution>
-    </executions>
-</plugin>
+          </execution>
+        </executions>
+      </plugin>
 
     </plugins>
   </build>
