@@ -5,8 +5,9 @@ mvn spotless:check
 EXIT_CODE=$?
 
 if [ $EXIT_CODE -ne 0 ]; then
-  echo "code unformatted, apply spotless"
+  echo "code unformatted, applying spotless"
   mvn spotless:apply
+  echo "code unformatted, applied spotless, please restage and commit again"
   exit $EXIT_CODE
 fi
 
