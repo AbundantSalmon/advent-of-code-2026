@@ -159,7 +159,7 @@
     <configuration>
         <preCommit>mvn spotless:apply</preCommit>
     </configuration>
-    <executions>
+      <executions>
         <execution>
             <goals>
                 <goal>install</goal>
