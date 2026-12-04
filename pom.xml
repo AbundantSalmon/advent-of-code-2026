@@ -158,25 +158,28 @@
             </pom>
           </configuration>
         </plugin>
+      </plugins>
+    </pluginManagement>
+    <plugins>
           <plugin>
     <groupId>com.rudikershaw.gitbuildhook</groupId>
     <artifactId>git-build-hook-maven-plugin</artifactId>
        <version>${git-build-hook-maven-plugin.version}</version>
     <configuration>
-            <installHooks>
-          <!-- The location of a git hook to install into the default hooks directory. -->
-          <pre-commit>precommit/pre-commit</pre-commit>
-        </installHooks>
+            <gitConfig>
+          <!-- The location of the directory you are using to store the Git hooks in your project. -->
+          <core.hooksPath>hooks/</core.hooksPath>
+        </gitConfig>
     </configuration>
       <executions>
         <execution>
             <goals>
-                  <goal>install</goal>
+                  <goal>configure</goal>
             </goals>
         </execution>
     </executions>
 </plugin>
-      </plugins>
-    </pluginManagement>
+
+    </plugins>
   </build>
 </project>
