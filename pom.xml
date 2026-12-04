@@ -168,7 +168,7 @@
       <executions>
         <execution>
             <goals>
-                <goal>install</goal>
+                  <goal>install</goal>
             </goals>
             <phase>initialize</phase>
         </execution>
