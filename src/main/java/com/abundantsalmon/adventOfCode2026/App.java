@@ -1,10 +1,9 @@
 package com.abundantsalmon.adventOfCode2026;
 
-/**
- * Hello world!
- */
+/** Hello world! */
 public class App {
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+  public static void main(String[] args) {
+
+    System.out.println("Hello World!");
+  }
 }
