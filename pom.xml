@@ -163,7 +163,10 @@
     <artifactId>git-build-hook-maven-plugin</artifactId>
        <version>${git-build-hook-maven-plugin.version}</version>
     <configuration>
-        <preCommit>mvn spotless:apply</preCommit>
+            <installHooks>
+          <!-- The location of a git hook to install into the default hooks directory. -->
+          <pre-commit>precommit/hook.sh</pre-commit>
+        </installHooks>
     </configuration>
       <executions>
         <execution>
