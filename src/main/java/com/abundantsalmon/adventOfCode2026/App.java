@@ -4,6 +4,22 @@ package com.abundantsalmon.adventOfCode2026;
 public class App {
   public static void main(String[] args) {
 
-    System.out.println("Hello World!");
+    int numberOfArguments = args.length;
+
+    if (numberOfArguments != 1) {
+      System.out.println("invalid number of arguments");
+      System.exit(1);
+    }
+
+    String firstArgument = args[0];
+
+    try {
+      int day = Integer.parseInt(firstArgument);
+      System.out.println("Running Day %d".formatted(day));
+
+    } catch (NumberFormatException e) {
+      System.out.println("Invalid day number");
+      System.exit(1);
+    }
   }
 }
