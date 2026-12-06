@@ -15,8 +15,8 @@ public class App {
 
     try {
       int day = Integer.parseInt(firstArgument);
-      System.out.println("Running Day %d".formatted(day));
-
+      DaySelector daySelector = new DaySelector();
+      daySelector.runDay(day);
     } catch (NumberFormatException e) {
       System.out.println("Invalid day number");
       System.exit(1);
