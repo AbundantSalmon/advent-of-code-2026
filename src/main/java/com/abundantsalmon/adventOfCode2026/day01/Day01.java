@@ -23,19 +23,26 @@ public class Day01 implements DayInterface {
       counts.merge(value, 1, Integer::sum);
     }
 
-    PriorityQueue<IdCountRecord> queue =
-        new PriorityQueue<IdCountRecord>((a, b) -> Integer.compare(b.count(), a.count()));
+    PriorityQueue<IdCountRecord> maxQueue = new PriorityQueue<IdCountRecord>(
+        (a, b) -> Integer.compare(b.count(), a.count()));
+
+    PriorityQueue<IdCountRecord> minQueue = new PriorityQueue<IdCountRecord>(
+        (a, b) -> Integer.compare(a.count(), b.count()));
 
     for (var entry : counts.entrySet()) {
-      queue.add(new IdCountRecord(entry.getKey(), entry.getValue()));
+      maxQueue.add(new IdCountRecord(entry.getKey(), entry.getValue()));
+      minQueue.add(new IdCountRecord(entry.getKey(), entry.getValue()));
     }
 
-    int value = 1;
+    int maxValue = 1;
+    int minValue = 1;
     for (int i = 0; i < 3; i++) {
-      value *= Integer.parseInt(queue.poll().id());
+      maxValue *= Integer.parseInt(maxQueue.poll().id());
+      minValue *= Integer.parseInt(minQueue.poll().id());
     }
 
-    System.out.println(value);
+    System.out.println(maxValue);
+    System.out.println(minValue);
   }
 
   @Override
