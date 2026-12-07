@@ -8,20 +8,20 @@ import java.nio.charset.StandardCharsets;
 import java.util.List;
 
 public interface DayInterface {
-  String getPart1Filename();
+  String getFilename();
 
-  default InputStream getPart1InputStream() {
-    InputStream input = getClass().getClassLoader().getResourceAsStream(getPart1Filename());
+  default InputStream getFileInputStream() {
+    InputStream input = getClass().getClassLoader().getResourceAsStream(getFilename());
     return input;
   }
 
-  default List<String> getPart1Lines() {
-    InputStream input = getPart1InputStream();
+  default List<String> getLines() {
+    InputStream input = getFileInputStream();
     try (BufferedReader reader = new BufferedReader(new InputStreamReader(input, StandardCharsets.UTF_8))) {
       List<String> lines = reader.lines().toList();
       return lines;
     } catch (IOException e) {
-      System.err.println("Failed to read: %s".formatted(getPart1Filename()));
+      System.err.println("Failed to read: %s".formatted(getFilename()));
       throw new IllegalStateException("Failed to read file");
     }
   }

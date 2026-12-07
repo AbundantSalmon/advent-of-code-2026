@@ -9,7 +9,7 @@ import java.util.PriorityQueue;
 public class Day01 implements DayInterface {
   @Override
   public void run() {
-    List<String> lines = getPart1Lines();
+    List<String> lines = getLines();
 
     Map<String, Integer> counts = new HashMap<String, Integer>();
 
@@ -46,7 +46,7 @@ public class Day01 implements DayInterface {
   }
 
   @Override
-  public String getPart1Filename() {
+  public String getFilename() {
     return "day01_1.txt";
   }
 }
