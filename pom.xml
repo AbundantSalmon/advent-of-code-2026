@@ -51,6 +51,11 @@
       <artifactId>git-build-hook-maven-plugin</artifactId>
       <version>${git-build-hook-maven-plugin.version}</version>
     </dependency>
+    <dependency>
+      <groupId>com.google.guava</groupId>
+      <artifactId>guava</artifactId>
+      <version>33.8.0-jre</version>
+    </dependency>
   </dependencies>
 
   <build>
